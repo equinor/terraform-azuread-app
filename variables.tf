@@ -90,7 +90,7 @@ variable "optional_claims_access_token" {
     `additional_properties` - List of additional properties of the claim. If a property exists in this list, it modifies the behaviour of the optional claim.
     Possible values are: cloud_displayname, dns_domain_and_sam_account_name, emit_as_roles, include_externally_authenticated_upn_without_hash, include_externally_authenticated_upn, max_size_limit, netbios_domain_and_sam_account_name, on_premise_security_identifier, sam_account_name, and use_guid.
     `essential` - Whether the claim specified by the client is necessary to ensure a smooth authorization experience.
-    `name` - The name of the optional claim. For predifined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
+    `name` - The name of the optional claim. For predefined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
     `source` - The source of the claim. If source is absent, the claim is a predefined optional claim. If source is user, the value of name is the extension property from the user object.
   EOT
   type = list(object({
@@ -108,7 +108,7 @@ variable "optional_claims_id_token" {
     `additional_properties` - List of additional properties of the claim. If a property exists in this list, it modifies the behaviour of the optional claim.
     Possible values are: cloud_displayname, dns_domain_and_sam_account_name, emit_as_roles, include_externally_authenticated_upn_without_hash, include_externally_authenticated_upn, max_size_limit, netbios_domain_and_sam_account_name, on_premise_security_identifier, sam_account_name, and use_guid.
     `essential` - Whether the claim specified by the client is necessary to ensure a smooth authorization experience.
-    `name` - The name of the optional claim. For predifined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
+    `name` - The name of the optional claim. For predefined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
     `source` - The source of the claim. If source is absent, the claim is a predefined optional claim. If source is user, the value of name is the extension property from the user object.
   EOT
   type = list(object({
@@ -126,7 +126,7 @@ variable "optional_claims_saml2_token" {
     `additional_properties` - List of additional properties of the claim. If a property exists in this list, it modifies the behaviour of the optional claim.
     Possible values are: cloud_displayname, dns_domain_and_sam_account_name, emit_as_roles, include_externally_authenticated_upn_without_hash, include_externally_authenticated_upn, max_size_limit, netbios_domain_and_sam_account_name, on_premise_security_identifier, sam_account_name, and use_guid.
     `essential` - Whether the claim specified by the client is necessary to ensure a smooth authorization experience.
-    `name` - The name of the optional claim. For predifined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
+    `name` - The name of the optional claim. For predefined optional claims see https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims-reference
     `source` - The source of the claim. If source is absent, the claim is a predefined optional claim. If source is user, the value of name is the extension property from the user object.
   EOT
   type = list(object({
@@ -161,7 +161,7 @@ variable "web_logout_url" {
 }
 
 variable "web_redirect_uris" {
-  description = "A list of URLs where OAuth 2.0 autorization codes and access tokens are sent."
+  description = "A list of URLs where OAuth 2.0 authorization codes and access tokens are sent."
   type        = list(string)
   default     = []
 
@@ -172,7 +172,7 @@ variable "web_redirect_uris" {
 }
 
 variable "single_page_application_redirect_uris" {
-  description = "A list of URLs where OAuth 2.0 autorization codes and access tokens are sent."
+  description = "A list of URLs where OAuth 2.0 authorization codes and access tokens are sent."
   type        = list(string)
   default     = []
 
@@ -183,7 +183,7 @@ variable "single_page_application_redirect_uris" {
 }
 
 variable "public_client_redirect_uris" {
-  description = "A list of URLs where public client (e.g. mobile) OAuth 2.0 autorization codes and access tokens are sent."
+  description = "A list of URLs where public client (e.g. mobile) OAuth 2.0 authorization codes and access tokens are sent."
   type        = list(string)
   default     = []
 }
